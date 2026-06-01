@@ -1,0 +1,295 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #fafafa;
+  color: #18181b;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #fafafa;
+}
+
+.container {
+  width: 100%;
+  max-width: 768px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #71717a;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 0;
+  font-size: 32px;
+  letter-spacing: -0.04em;
+}
+
+.header p:last-child {
+  margin: 8px 0 0;
+  color: #52525b;
+  font-size: 14px;
+}
+
+.card {
+  border: 1px solid #e4e4e7;
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.control-card {
+  margin-bottom: 16px;
+  padding: 16px;
+}
+
+.control-layout {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  gap: 16px;
+}
+
+.control-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.label {
+  margin: 0 0 8px;
+  color: #52525b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.button-row,
+.action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 14px;
+  border-radius: 14px;
+  border: 1px solid #18181b;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.1s ease, background 0.2s ease;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-default {
+  background: #18181b;
+  color: white;
+}
+
+.btn-outline {
+  background: white;
+  color: #18181b;
+  border-color: #d4d4d8;
+}
+
+.btn-outline:hover {
+  background: #f4f4f5;
+}
+
+.number-input {
+  width: 132px;
+  height: 40px;
+  border: 1px solid #d4d4d8;
+  border-radius: 14px;
+  padding: 0 12px;
+  font-size: 16px;
+  font-weight: 800;
+  outline: none;
+}
+
+.number-input:focus {
+  border-color: #71717a;
+  box-shadow: 0 0 0 3px rgba(113, 113, 122, 0.18);
+}
+
+.range-text {
+  margin: 8px 0 0;
+  color: #71717a;
+  font-size: 12px;
+}
+
+.game-card {
+  padding: 24px;
+}
+
+.game-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.muted {
+  margin: 0;
+  color: #71717a;
+  font-size: 14px;
+}
+
+.title-line {
+  margin: 4px 0 0;
+  font-weight: 800;
+}
+
+.next-box {
+  text-align: right;
+}
+
+.next-box p:last-child {
+  margin: 2px 0 0;
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.maze {
+  width: 100%;
+  max-width: 448px;
+  margin: 0 auto;
+  display: grid;
+  overflow: hidden;
+  border: 1px solid #d4d4d8;
+  border-radius: 22px;
+  background: white;
+}
+
+.cell {
+  aspect-ratio: 1 / 1;
+  border: 1px solid #d4d4d8;
+  background: white;
+  color: #18181b;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 900;
+  transition: background 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cell:hover {
+  background: #f4f4f5;
+}
+
+.small-cell {
+  font-size: 16px;
+}
+
+.selected {
+  background: #18181b;
+  color: white;
+}
+
+.hint {
+  box-shadow: inset 0 0 0 4px #a1a1aa;
+}
+
+.wrong {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.progress-wrap {
+  margin-top: 20px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #71717a;
+  font-size: 14px;
+}
+
+.progress-track {
+  height: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e4e4e7;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: #18181b;
+  transition: width 0.2s ease;
+}
+
+.success-box {
+  margin-top: 20px;
+  padding: 16px;
+  border-radius: 22px;
+  background: #18181b;
+  color: white;
+  text-align: center;
+}
+
+.success-title {
+  margin: 8px 0 4px;
+  font-weight: 900;
+}
+
+.success-box p:last-child {
+  margin: 0;
+  color: #d4d4d8;
+  font-size: 14px;
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding: 16px;
+  }
+
+  .control-layout,
+  .control-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .action-row {
+    justify-content: stretch;
+  }
+
+  .action-row .btn {
+    flex: 1;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .game-card {
+    padding: 16px;
+  }
+}
